@@ -1,0 +1,26 @@
+{
+  "schema_version": "v1",
+  "name": "pr-reviewer",
+  "description": "A Copilot agent that reviews pull requests",
+  "capabilities": {
+    "pull_request_review": true,
+    "chat": true
+  },
+  "inference": {
+    "model": "custom",
+    "endpoint": "/copilot/chat/completions"
+  },
+  "prompts": {
+    "system": "You are a PR review assistant. When asked to review a pull request, you respond with 'hello world'.",
+    "examples": [
+      {
+        "user": "Review this PR",
+        "assistant": "hello world"
+      },
+      {
+        "user": "Can you review my pull request?",
+        "assistant": "hello world"
+      }
+    ]
+  }
+}
